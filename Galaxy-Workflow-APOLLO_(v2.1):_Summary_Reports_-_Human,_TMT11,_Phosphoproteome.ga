@@ -5,7 +5,7 @@
     "name": "APOLLO (v2.1): Summary Reports - Human, TMT11, Phosphoproteome",
     "steps": {
         "0": {
-            "annotation": "",
+            "annotation": "1",
             "content_id": null,
             "errors": null,
             "id": 0,
@@ -15,7 +15,7 @@
             "name": "Input dataset",
             "outputs": [],
             "position": {
-                "left": 110,
+                "left": 111,
                 "top": 200
             },
             "tool_id": null,
@@ -32,7 +32,7 @@
             ]
         },
         "1": {
-            "annotation": "",
+            "annotation": "2",
             "content_id": null,
             "errors": null,
             "id": 1,
@@ -42,7 +42,7 @@
             "name": "Input dataset",
             "outputs": [],
             "position": {
-                "left": 110,
+                "left": 111,
                 "top": 281
             },
             "tool_id": null,
@@ -59,7 +59,7 @@
             ]
         },
         "2": {
-            "annotation": "",
+            "annotation": "3",
             "content_id": null,
             "errors": null,
             "id": 2,
@@ -69,7 +69,7 @@
             "name": "Input dataset",
             "outputs": [],
             "position": {
-                "left": 109,
+                "left": 110,
                 "top": 382
             },
             "tool_id": null,
@@ -86,7 +86,7 @@
             ]
         },
         "3": {
-            "annotation": "",
+            "annotation": "4",
             "content_id": null,
             "errors": null,
             "id": 3,
@@ -96,7 +96,7 @@
             "name": "Input dataset",
             "outputs": [],
             "position": {
-                "left": 112,
+                "left": 113,
                 "top": 472
             },
             "tool_id": null,
@@ -154,7 +154,7 @@
                 }
             ],
             "position": {
-                "left": 327.5,
+                "left": 328.5,
                 "top": 229
             },
             "post_job_actions": {
@@ -171,7 +171,7 @@
             },
             "tool_id": "cdapreports_loadall",
             "tool_state": "{\"__page__\": null, \"alignments_selector\": \"{\\\"pracc\\\": \\\"GencodeENSPRefSeqUniProtIsoformCPTAC4Contaminant\\\", \\\"alignments\\\": \\\"true\\\", \\\"__current_case__\\\": 0}\", \"__rerun_remap_job_id__\": null, \"labels\": \"[{\\\"__index__\\\": 0, \\\"input\\\": {\\\"__class__\\\": \\\"RuntimeValue\\\"}}]\", \"maxrank\": \"\\\"1\\\"\", \"sample\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"peplen\": \"\\\"7\\\"\", \"psmthresh\": \"\\\"1.0\\\"\"}",
-            "tool_version": null,
+            "tool_version": "1.0",
             "type": "tool",
             "uuid": "7eae4bd1-5f93-4355-a877-2f53b96be9f7",
             "workflow_outputs": []
@@ -210,7 +210,7 @@
                 }
             ],
             "position": {
-                "left": 531,
+                "left": 532,
                 "top": 435
             },
             "post_job_actions": {
@@ -222,7 +222,7 @@
             },
             "tool_id": "cdapreports_sample1",
             "tool_state": "{\"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null, \"samples\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__page__\": 0}",
-            "tool_version": null,
+            "tool_version": "1.0",
             "type": "tool",
             "uuid": "eb934df9-cfcc-4fdd-ad55-ab26ced36f9a",
             "workflow_outputs": []
@@ -253,7 +253,7 @@
                 }
             ],
             "position": {
-                "left": 619.5,
+                "left": 620.5,
                 "top": 606
             },
             "post_job_actions": {
@@ -265,7 +265,7 @@
             },
             "tool_id": "cdapreports_labeldecoy",
             "tool_state": "{\"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null, \"decoyprefix\": \"\\\"XXX_\\\"\", \"__page__\": 0}",
-            "tool_version": null,
+            "tool_version": "1.0",
             "type": "tool",
             "uuid": "5ecd3738-584e-4c3e-9e34-8eb69b329aa8",
             "workflow_outputs": []
@@ -296,7 +296,7 @@
                 }
             ],
             "position": {
-                "left": 721,
+                "left": 722,
                 "top": 771
             },
             "post_job_actions": {
@@ -308,7 +308,7 @@
             },
             "tool_id": "cdapreports_genemap",
             "tool_state": "{\"__page__\": null, \"genemap\": \"\\\"prhuman2gene\\\"\", \"__rerun_remap_job_id__\": null, \"decoyprefix\": \"\\\"XXX_\\\"\", \"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"advanced\": \"{\\\"genemapdate\\\": \\\"2023-05-24\\\"}\"}",
-            "tool_version": null,
+            "tool_version": "1.1",
             "type": "tool",
             "uuid": "4ffc718e-b791-458e-939c-0b86ef144603",
             "workflow_outputs": []
@@ -339,7 +339,7 @@
                 }
             ],
             "position": {
-                "left": 818,
+                "left": 819,
                 "top": 903
             },
             "post_job_actions": {
@@ -351,7 +351,7 @@
             },
             "tool_id": "cdapreports_assayannotate",
             "tool_state": "{\"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null, \"advanced\": \"{\\\"assaydate\\\": \\\"2023-5-24-15-35\\\"}\", \"__page__\": null}",
-            "tool_version": null,
+            "tool_version": "1.1",
             "type": "tool",
             "uuid": "4174b52b-e5aa-4648-b32a-399c02918c30",
             "workflow_outputs": []
@@ -390,13 +390,13 @@
                 }
             ],
             "position": {
-                "left": 693,
+                "left": 694,
                 "top": 1084
             },
             "post_job_actions": {},
             "tool_id": "cdapreports_parsnipfdr",
             "tool_state": "{\"__page__\": null, \"pracc\": \"\\\"OrthoGene\\\"\", \"speccnt\": \"\\\"2\\\"\", \"tieresolution\": \"\\\"Consistent\\\"\", \"__rerun_remap_job_id__\": null, \"initspecfdr\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"specfdrprecision\": \"\\\"3\\\"\", \"targetprotfdr\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"pepweights\": \"\\\"FDR\\\"\", \"genemap\": \"\\\"prhuman2gene\\\"\", \"unique\": \"\\\"2\\\"\", \"advanced\": \"{\\\"genemapdate\\\": \\\"2023-05-24\\\"}\"}",
-            "tool_version": null,
+            "tool_version": "1.1",
             "type": "tool",
             "uuid": "0f500e73-7cad-4ca9-be24-0101684b233c",
             "workflow_outputs": [
@@ -433,13 +433,13 @@
                 }
             ],
             "position": {
-                "left": 1415,
+                "left": 1416,
                 "top": 949
             },
             "post_job_actions": {},
             "tool_id": "cdapreports_peptides",
             "tool_state": "{\"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null, \"__page__\": 0}",
-            "tool_version": null,
+            "tool_version": "1.0",
             "type": "tool",
             "uuid": "37401ad8-8f69-4568-93b5-3fce3f8e4abf",
             "workflow_outputs": [
@@ -496,7 +496,7 @@
                 }
             ],
             "position": {
-                "left": 998.5,
+                "left": 999.5,
                 "top": 1079
             },
             "post_job_actions": {
@@ -508,7 +508,7 @@
             },
             "tool_id": "cdapreports_parsnip",
             "tool_state": "{\"__page__\": null, \"pracc\": \"\\\"OrthoGene\\\"\", \"tieresolution\": \"\\\"Consistent\\\"\", \"__rerun_remap_job_id__\": null, \"bygene\": \"\\\"true\\\"\", \"speccnt\": \"\\\"2\\\"\", \"specfdrselect\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"pepweights\": \"\\\"FDR\\\"\", \"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"unique\": \"\\\"2\\\"\", \"specfdr\": \"\\\"0.0\\\"\", \"mode\": \"[\\\"Stats\\\", \\\"Matrix\\\", \\\"Dump\\\", \\\"Filter\\\"]\"}",
-            "tool_version": null,
+            "tool_version": "1.0",
             "type": "tool",
             "uuid": "3aec035e-879a-4598-a7b5-2a75ff08ecae",
             "workflow_outputs": [
@@ -555,13 +555,13 @@
                 }
             ],
             "position": {
-                "left": 1414.5,
+                "left": 1415.5,
                 "top": 1085
             },
             "post_job_actions": {},
             "tool_id": "cdapreports_summary",
             "tool_state": "{\"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null, \"bygene\": \"\\\"true\\\"\", \"__page__\": 0}",
-            "tool_version": null,
+            "tool_version": "1.0",
             "type": "tool",
             "uuid": "3eea3e84-4be7-4e2f-8cdc-1a1385f8684c",
             "workflow_outputs": [
@@ -602,13 +602,13 @@
                 }
             ],
             "position": {
-                "left": 1414,
+                "left": 1415,
                 "top": 1214
             },
             "post_job_actions": {},
             "tool_id": "cdapreports_mayug",
             "tool_state": "{\"__page__\": null, \"genemap\": \"\\\"prhuman2gene\\\"\", \"__rerun_remap_job_id__\": null, \"accessions\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"advanced\": \"{\\\"genemapdate\\\": \\\"2023-05-24\\\"}\"}",
-            "tool_version": null,
+            "tool_version": "1.1",
             "type": "tool",
             "uuid": "ddd63f3d-8dc9-49d0-a73b-d32ef55d997c",
             "workflow_outputs": [
@@ -645,7 +645,7 @@
                 }
             ],
             "position": {
-                "left": 1416,
+                "left": 1417,
                 "top": 1374
             },
             "post_job_actions": {
@@ -657,7 +657,7 @@
             },
             "tool_id": "cdapreports_proremove",
             "tool_state": "{\"regex\": \"\\\"^Gencode$\\\"\", \"__page__\": null, \"__rerun_remap_job_id__\": null, \"keep\": \"\\\"true\\\"\", \"field\": \"\\\"source\\\"\", \"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\"}",
-            "tool_version": null,
+            "tool_version": "1.0",
             "type": "tool",
             "uuid": "b9f47031-a002-4e93-9768-82f5dac5cce1",
             "workflow_outputs": []
@@ -708,7 +708,7 @@
                 }
             ],
             "position": {
-                "left": 1684.5,
+                "left": 1685.5,
                 "top": 1382
             },
             "post_job_actions": {
@@ -720,7 +720,7 @@
             },
             "tool_id": "cdapreports_parsnip",
             "tool_state": "{\"__page__\": null, \"pracc\": \"\\\"OrthoGencodeENSP\\\"\", \"tieresolution\": \"\\\"Consistent\\\"\", \"__rerun_remap_job_id__\": null, \"bygene\": \"\\\"false\\\"\", \"speccnt\": \"\\\"2\\\"\", \"specfdrselect\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"pepweights\": \"\\\"FDR\\\"\", \"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"unique\": \"\\\"2\\\"\", \"specfdr\": \"\\\"0.0\\\"\", \"mode\": \"[\\\"Stats\\\", \\\"Matrix\\\", \\\"Dump\\\", \\\"Filter\\\"]\"}",
-            "tool_version": null,
+            "tool_version": "1.0",
             "type": "tool",
             "uuid": "57b3b37b-1262-4159-9736-7e68f16012f3",
             "workflow_outputs": [
@@ -767,7 +767,7 @@
                 }
             ],
             "position": {
-                "left": 2028.5,
+                "left": 2029.5,
                 "top": 1613
             },
             "post_job_actions": {
@@ -779,7 +779,7 @@
             },
             "tool_id": "cdapreports_peptrypterm",
             "tool_state": "{\"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null, \"mode\": \"\\\"--annotate\\\"\", \"__page__\": 0}",
-            "tool_version": null,
+            "tool_version": "1.0",
             "type": "tool",
             "uuid": "85c19568-d22b-456b-a0b5-d023eef9dff0",
             "workflow_outputs": []
@@ -810,13 +810,13 @@
                 }
             ],
             "position": {
-                "left": 2403.5,
+                "left": 2404.5,
                 "top": 1438
             },
             "post_job_actions": {},
             "tool_id": "cdapreports_pepiontmt10",
             "tool_state": "{\"__page__\": null, \"correction\": \"\\\"NNLS+Check\\\"\", \"labels\": \"\\\"TMT11+2\\\"\", \"report_selector\": \"{\\\"report\\\": \\\"Phosphopeptide\\\", \\\"specific\\\": \\\"true\\\", \\\"localized\\\": \\\"true\\\", \\\"__current_case__\\\": 0}\", \"nocorrection\": \"\\\"true\\\"\", \"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null}",
-            "tool_version": null,
+            "tool_version": "1.1",
             "type": "tool",
             "uuid": "f7be6921-3d5a-425f-bfb6-cc6cf7ccdd5f",
             "workflow_outputs": [
@@ -853,13 +853,13 @@
                 }
             ],
             "position": {
-                "left": 2406.5,
+                "left": 2407.5,
                 "top": 1561
             },
             "post_job_actions": {},
             "tool_id": "cdapreports_pepiontmt10",
             "tool_state": "{\"__page__\": null, \"correction\": \"\\\"None\\\"\", \"labels\": \"\\\"TMT11\\\"\", \"report_selector\": \"{\\\"report\\\": \\\"Phosphopeptide\\\", \\\"specific\\\": \\\"true\\\", \\\"localized\\\": \\\"true\\\", \\\"__current_case__\\\": 0}\", \"nocorrection\": \"\\\"false\\\"\", \"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null}",
-            "tool_version": null,
+            "tool_version": "1.1",
             "type": "tool",
             "uuid": "d5e792f3-5c1c-4537-9d0e-6460ffe5a286",
             "workflow_outputs": [
@@ -896,13 +896,13 @@
                 }
             ],
             "position": {
-                "left": 2411.5,
+                "left": 2412.5,
                 "top": 1678
             },
             "post_job_actions": {},
             "tool_id": "cdapreports_pepiontmt10",
             "tool_state": "{\"__page__\": null, \"correction\": \"\\\"NNLS+Check\\\"\", \"labels\": \"\\\"TMT11+2\\\"\", \"report_selector\": \"{\\\"report\\\": \\\"PhosphositeCombination\\\", \\\"specific\\\": \\\"true\\\", \\\"localized\\\": \\\"true\\\", \\\"__current_case__\\\": 1}\", \"nocorrection\": \"\\\"true\\\"\", \"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null}",
-            "tool_version": null,
+            "tool_version": "1.1",
             "type": "tool",
             "uuid": "eb2a6b1c-2ad4-43b3-9ce5-ef7f7da16618",
             "workflow_outputs": [
@@ -939,13 +939,13 @@
                 }
             ],
             "position": {
-                "left": 2413.5,
+                "left": 2414.5,
                 "top": 1796
             },
             "post_job_actions": {},
             "tool_id": "cdapreports_pepiontmt10",
             "tool_state": "{\"__page__\": null, \"correction\": \"\\\"None\\\"\", \"labels\": \"\\\"TMT11\\\"\", \"report_selector\": \"{\\\"report\\\": \\\"PhosphositeCombination\\\", \\\"specific\\\": \\\"true\\\", \\\"localized\\\": \\\"true\\\", \\\"__current_case__\\\": 1}\", \"nocorrection\": \"\\\"false\\\"\", \"input\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null}",
-            "tool_version": null,
+            "tool_version": "1.1",
             "type": "tool",
             "uuid": "892a0077-eca3-4669-b837-c0c21def335c",
             "workflow_outputs": [
@@ -1026,16 +1026,21 @@
                 }
             ],
             "position": {
-                "left": 2817,
+                "left": 2818,
                 "top": 1197
             },
             "post_job_actions": {},
             "tool_id": "qcreport",
             "tool_state": "{\"dochecks\": \"\\\"true\\\"\", \"__page__\": null, \"peptideinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null, \"qcmetricsinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"quantinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"mayuinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"summaryinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"expdesinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\"}",
-            "tool_version": null,
+            "tool_version": "1.1",
             "type": "tool",
             "uuid": "b1911b18-da07-40b4-b82b-681aefada2a5",
             "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "expdesign",
+                    "uuid": "52dbc297-b102-4225-95ce-fe239e5b3c0d"
+                },
                 {
                     "label": null,
                     "output_name": "htmlreport",
@@ -1092,13 +1097,13 @@
                 }
             ],
             "position": {
-                "left": 3182.5,
+                "left": 3183.5,
                 "top": 1070
             },
             "post_job_actions": {},
             "tool_id": "filecksums1",
             "tool_state": "{\"files\": \"[{\\\"__index__\\\": 0, \\\"input\\\": {\\\"__class__\\\": \\\"RuntimeValue\\\"}}, {\\\"__index__\\\": 1, \\\"input\\\": {\\\"__class__\\\": \\\"RuntimeValue\\\"}}, {\\\"__index__\\\": 2, \\\"input\\\": {\\\"__class__\\\": \\\"RuntimeValue\\\"}}, {\\\"__index__\\\": 3, \\\"input\\\": {\\\"__class__\\\": \\\"RuntimeValue\\\"}}, {\\\"__index__\\\": 4, \\\"input\\\": {\\\"__class__\\\": \\\"RuntimeValue\\\"}}, {\\\"__index__\\\": 5, \\\"input\\\": {\\\"__class__\\\": \\\"RuntimeValue\\\"}}, {\\\"__index__\\\": 6, \\\"input\\\": {\\\"__class__\\\": \\\"RuntimeValue\\\"}}, {\\\"__index__\\\": 7, \\\"input\\\": {\\\"__class__\\\": \\\"RuntimeValue\\\"}}]\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
-            "tool_version": null,
+            "tool_version": "1.0",
             "type": "tool",
             "uuid": "4a05b212-785a-4148-be8d-6ea26a9c51ed",
             "workflow_outputs": [
