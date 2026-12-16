@@ -1019,10 +1019,6 @@
                 {
                     "name": "htmlreport",
                     "type": "html"
-                },
-                {
-                    "name": "expdesign",
-                    "type": "tabular"
                 }
             ],
             "position": {
@@ -1032,15 +1028,10 @@
             "post_job_actions": {},
             "tool_id": "qcreport",
             "tool_state": "{\"dochecks\": \"\\\"true\\\"\", \"__page__\": null, \"peptideinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"__rerun_remap_job_id__\": null, \"qcmetricsinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"quantinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"mayuinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"summaryinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\", \"expdesinput\": \"{\\\"__class__\\\": \\\"RuntimeValue\\\"}\"}",
-            "tool_version": "1.1",
+            "tool_version": "1.0",
             "type": "tool",
             "uuid": "b1911b18-da07-40b4-b82b-681aefada2a5",
             "workflow_outputs": [
-                {
-                    "label": null,
-                    "output_name": "expdesign",
-                    "uuid": "52dbc297-b102-4225-95ce-fe239e5b3c0d"
-                },
                 {
                     "label": null,
                     "output_name": "htmlreport",
